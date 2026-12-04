@@ -8,10 +8,7 @@ updates:
     # Keep in sync with bunfig.toml's minimumReleaseAge (14 days)
     cooldown:
       default-days: 14
-    groups:
-      dependencies:
-        patterns:
-          - "*"
+    open-pull-requests-limit: 3
     commit-message:
       prefix: chore
       include: scope
@@ -28,10 +25,7 @@ updates:
       interval: monthly
     cooldown:
       default-days: 14
-    groups:
-      github-actions:
-        patterns:
-          - "*"
+    open-pull-requests-limit: 3
     commit-message:
       prefix: ci
       include: scope
