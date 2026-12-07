@@ -14,7 +14,6 @@ Bun is the runtime, package manager, and test runner. There is no Node/npm/pnpm 
 bun run lint                    # lint + format check (no writes)
 bun run lint:ci                 # same, CI reporters, warnings fail - what CI runs
 bun run lint:fix                # autofix lint + format
-bun run format                  # biome format --write; formatting only, no lint
 bun run type-check              # tsc --noEmit; emits nothing, type-only
 bun test src/ledger/money       # run a single dir/file's tests (omit path for all)
 bun run test:coverage           # run tests and print coverage

@@ -12,7 +12,6 @@
     "lint:ci": "biome ci --error-on-warnings .",
     "preinstall": "bun scripts/check-bun-version.ts",
     "prepare": "husky",
-    "format": "biome format --write .",
     "type-check": "tsc --noEmit",
     "test": "bun test",
     "test:coverage": "bun test --coverage",
